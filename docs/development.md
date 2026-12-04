@@ -23,7 +23,7 @@ GOWORK=off go get github.com/MoQ-it/moqt@<commit> && GOWORK=off go mod tidy
 GOWORK=off go test -race ./...
 ```
 
-The Docker image (`deploy/Dockerfile`, built from this directory alone) takes both the Go module and its TypeScript package from the pinned version.
+The Docker image (`deploy/Dockerfile`, built from this directory alone) takes both the Go module and its TypeScript package from the pinned version. Build it with `make docker-build`, and push it to `vpbx/moqit` with `make docker-push` (after `docker login`); set `TAG=` (default `latest`) or `IMAGE=` to change the name.
 
 ## Tests
 
